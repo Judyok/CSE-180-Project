@@ -1,0 +1,261 @@
+[0.364s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'search', '--event-handlers', 'console_cohesion+']
+[0.365s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=['console_cohesion+'], ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['search'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7e75f5c06de0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e75f5c06c00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e75f5c06c00>>)
+[0.459s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.463s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.463s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.464s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.464s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/evanl/CSE180/CSE-180-Project'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extensions ['ignore', 'ignore_ament_install']
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extension 'ignore'
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extension 'ignore_ament_install'
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extensions ['colcon_pkg']
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extension 'colcon_pkg'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extensions ['colcon_meta']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extension 'colcon_meta'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extensions ['ros']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extension 'ros'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extensions ['cmake', 'python']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extension 'cmake'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extension 'python'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extensions ['python_setup_py']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP) by extension 'python_setup_py'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extensions ['ignore', 'ignore_ament_install']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extension 'ignore'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extension 'ignore_ament_install'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extensions ['colcon_pkg']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extension 'colcon_pkg'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extensions ['colcon_meta']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extension 'colcon_meta'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extensions ['ros']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extension 'ros'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extensions ['cmake', 'python']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extension 'cmake'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extension 'python'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extensions ['python_setup_py']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP) by extension 'python_setup_py'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/build) by extensions ['ignore', 'ignore_ament_install']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/build) by extension 'ignore'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/build) ignored
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/install) by extensions ['ignore', 'ignore_ament_install']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/install) by extension 'ignore'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/install) ignored
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/log) by extensions ['ignore', 'ignore_ament_install']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/log) by extension 'ignore'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/log) ignored
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extensions ['ignore', 'ignore_ament_install']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extension 'ignore'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extension 'ignore_ament_install'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extensions ['colcon_pkg']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extension 'colcon_pkg'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extensions ['colcon_meta']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extension 'colcon_meta'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extensions ['ros']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extension 'ros'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extensions ['cmake', 'python']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extension 'cmake'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extension 'python'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extensions ['python_setup_py']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src) by extension 'python_setup_py'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extensions ['ignore', 'ignore_ament_install']
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extension 'ignore'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extension 'ignore_ament_install'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extensions ['colcon_pkg']
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extension 'colcon_pkg'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extensions ['colcon_meta']
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extension 'colcon_meta'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extensions ['ros']
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/examples) by extension 'ros'
+[0.537s] DEBUG:colcon.colcon_core.package_identification:Package 'MRTP/MRTP/src/examples' with type 'ros.ament_cmake' and name 'examples'
+[0.537s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extensions ['ignore', 'ignore_ament_install']
+[0.537s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extension 'ignore'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extension 'ignore_ament_install'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extensions ['colcon_pkg']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extension 'colcon_pkg'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extensions ['colcon_meta']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extension 'colcon_meta'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extensions ['ros']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/gazeboenvs) by extension 'ros'
+[0.539s] DEBUG:colcon.colcon_core.package_identification:Package 'MRTP/MRTP/src/gazeboenvs' with type 'ros.ament_python' and name 'gazeboenvs'
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extensions ['ignore', 'ignore_ament_install']
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extension 'ignore'
+[0.539s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extension 'ignore_ament_install'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extensions ['colcon_pkg']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extension 'colcon_pkg'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extensions ['colcon_meta']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extension 'colcon_meta'
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extensions ['ros']
+[0.540s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/multipletopics) by extension 'ros'
+[0.541s] DEBUG:colcon.colcon_core.package_identification:Package 'MRTP/MRTP/src/multipletopics' with type 'ros.ament_cmake' and name 'multipletopics'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extension 'ignore'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extension 'ignore_ament_install'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extensions ['colcon_pkg']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extension 'colcon_pkg'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extensions ['colcon_meta']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extension 'colcon_meta'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extensions ['ros']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/navigation) by extension 'ros'
+[0.543s] DEBUG:colcon.colcon_core.package_identification:Package 'MRTP/MRTP/src/navigation' with type 'ros.ament_cmake' and name 'navigation'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extensions ['ignore', 'ignore_ament_install']
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extension 'ignore'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extension 'ignore_ament_install'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extensions ['colcon_pkg']
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extension 'colcon_pkg'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extensions ['colcon_meta']
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extension 'colcon_meta'
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extensions ['ros']
+[0.543s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/MRTP/src/talklisten) by extension 'ros'
+[0.544s] DEBUG:colcon.colcon_core.package_identification:Package 'MRTP/MRTP/src/talklisten' with type 'ros.ament_cmake' and name 'talklisten'
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extensions ['ignore', 'ignore_ament_install']
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extension 'ignore'
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extension 'ignore_ament_install'
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extensions ['colcon_pkg']
+[0.545s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extension 'colcon_pkg'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extensions ['colcon_meta']
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extension 'colcon_meta'
+[0.546s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extensions ['ros']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extension 'ros'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extensions ['cmake', 'python']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extension 'cmake'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extension 'python'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extensions ['python_setup_py']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/docker) by extension 'python_setup_py'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extensions ['ignore', 'ignore_ament_install']
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extension 'ignore'
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extension 'ignore_ament_install'
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extensions ['colcon_pkg']
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extension 'colcon_pkg'
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extensions ['colcon_meta']
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extension 'colcon_meta'
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extensions ['ros']
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(MRTP/unsorted) by extension 'ros'
+[0.549s] DEBUG:colcon.colcon_core.package_identification:Package 'MRTP/unsorted' with type 'ros.ament_cmake' and name 'first'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.549s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.550s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.550s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.550s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.550s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.550s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.551s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extensions ['ignore', 'ignore_ament_install']
+[0.551s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extension 'ignore'
+[0.551s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extension 'ignore_ament_install'
+[0.551s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extensions ['colcon_pkg']
+[0.551s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extension 'colcon_pkg'
+[0.551s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extensions ['colcon_meta']
+[0.552s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extension 'colcon_meta'
+[0.552s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extensions ['ros']
+[0.552s] Level 1:colcon.colcon_core.package_identification:_identify(search) by extension 'ros'
+[0.554s] DEBUG:colcon.colcon_core.package_identification:Package 'search' with type 'ros.ament_cmake' and name 'search'
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.555s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.555s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.594s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'examples' in 'MRTP/MRTP/src/examples'
+[0.594s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'first' in 'MRTP/unsorted'
+[0.594s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'gazeboenvs' in 'MRTP/MRTP/src/gazeboenvs'
+[0.595s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'multipletopics' in 'MRTP/MRTP/src/multipletopics'
+[0.595s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'navigation' in 'MRTP/MRTP/src/navigation'
+[0.595s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'talklisten' in 'MRTP/MRTP/src/talklisten'
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_args' from command line to 'None'
+[0.596s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_target' from command line to 'None'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_clean_cache' from command line to 'False'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_clean_first' from command line to 'False'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_force_configure' from command line to 'False'
+[0.597s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'ament_cmake_args' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'catkin_cmake_args' from command line to 'None'
+[0.598s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.598s] DEBUG:colcon.colcon_core.verb:Building package 'search' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/evanl/CSE180/CSE-180-Project/build/search', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/evanl/CSE180/CSE-180-Project/install/search', 'merge_install': False, 'path': '/home/evanl/CSE180/CSE-180-Project/search', 'symlink_install': False, 'test_result_base': None}
+[0.598s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.601s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.601s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/evanl/CSE180/CSE-180-Project/search' with build type 'ament_cmake'
+[0.602s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/evanl/CSE180/CSE-180-Project/search'
+[0.609s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.609s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.642s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/build/search -- -j20 -l20
+[0.793s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/evanl/CSE180/CSE-180-Project/build/search' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/build/search -- -j20 -l20
+[0.813s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/evanl/CSE180/CSE-180-Project/build/search
+[0.837s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(search)
+[0.838s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/evanl/CSE180/CSE-180-Project/build/search' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/evanl/CSE180/CSE-180-Project/build/search
+[0.846s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search' for CMake module files
+[0.847s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search' for CMake config files
+[0.847s] Level 1:colcon.colcon_core.shell:create_environment_hook('search', 'cmake_prefix_path')
+[0.847s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/hook/cmake_prefix_path.dsv'
+[0.848s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/hook/cmake_prefix_path.sh'
+[0.850s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/lib'
+[0.851s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/bin'
+[0.851s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/lib/pkgconfig/search.pc'
+[0.855s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/lib/python3.12/site-packages'
+[0.855s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/bin'
+[0.856s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.dsv'
+[0.857s] INFO:colcon.colcon_core.shell:Creating package script '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.sh'
+[0.859s] INFO:colcon.colcon_core.shell:Creating package script '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.bash'
+[0.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.zsh'
+[0.861s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/evanl/CSE180/CSE-180-Project/install/search/share/colcon-core/packages/search)
+[0.862s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(search)
+[0.863s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search' for CMake module files
+[0.863s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search' for CMake config files
+[0.864s] Level 1:colcon.colcon_core.shell:create_environment_hook('search', 'cmake_prefix_path')
+[0.864s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/hook/cmake_prefix_path.dsv'
+[0.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/hook/cmake_prefix_path.sh'
+[0.867s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/lib'
+[0.867s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/bin'
+[0.867s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/lib/pkgconfig/search.pc'
+[0.867s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/lib/python3.12/site-packages'
+[0.868s] Level 1:colcon.colcon_core.environment:checking '/home/evanl/CSE180/CSE-180-Project/install/search/bin'
+[0.869s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.dsv'
+[0.870s] INFO:colcon.colcon_core.shell:Creating package script '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.sh'
+[0.871s] INFO:colcon.colcon_core.shell:Creating package script '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.bash'
+[0.871s] INFO:colcon.colcon_core.shell:Creating package script '/home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.zsh'
+[0.872s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/evanl/CSE180/CSE-180-Project/install/search/share/colcon-core/packages/search)
+[0.873s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.874s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.874s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.874s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.127s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[1.127s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.127s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.127s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.132s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[1.133s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.133s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/evanl/CSE180/CSE-180-Project/install/local_setup.sh'
+[1.134s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/evanl/CSE180/CSE-180-Project/install/_local_setup_util_sh.py'
+[1.136s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/evanl/CSE180/CSE-180-Project/install/setup.sh'
+[1.139s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/evanl/CSE180/CSE-180-Project/install/local_setup.bash'
+[1.140s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/evanl/CSE180/CSE-180-Project/install/setup.bash'
+[1.142s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/evanl/CSE180/CSE-180-Project/install/local_setup.zsh'
+[1.144s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/evanl/CSE180/CSE-180-Project/install/setup.zsh'

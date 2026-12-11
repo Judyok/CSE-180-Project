@@ -1,0 +1,19 @@
+[100%] Built target warehouse_search_node
+-- Install configuration: ""
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/lib/search/camera.py
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/lib/search/depth_reader.py
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/ament_index/resource_index/package_run_dependencies/search
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/ament_index/resource_index/parent_prefix_path/search
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/environment/ament_prefix_path.sh
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/environment/path.sh
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/environment/path.dsv
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/local_setup.bash
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/local_setup.sh
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/local_setup.zsh
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/local_setup.dsv
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.dsv
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/ament_index/resource_index/packages/search
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/cmake/searchConfig.cmake
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/cmake/searchConfig-version.cmake
+-- Up-to-date: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.xml

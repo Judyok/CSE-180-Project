@@ -1,0 +1,6 @@
+Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/evanl/CSE180/CSE-180-Project/search -DCMAKE_INSTALL_PREFIX=/home/evanl/CSE180/CSE-180-Project/install/search
+Invoked command in '/home/evanl/CSE180/CSE-180-Project/build/search' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/evanl/CSE180/CSE-180-Project/search -DCMAKE_INSTALL_PREFIX=/home/evanl/CSE180/CSE-180-Project/install/search
+Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/build/search -- -j20 -l20
+Invoked command in '/home/evanl/CSE180/CSE-180-Project/build/search' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/build/search -- -j20 -l20
+Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/evanl/CSE180/CSE-180-Project/build/search
+Invoked command in '/home/evanl/CSE180/CSE-180-Project/build/search' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/evanl/CSE180/CSE-180-Project/build/search

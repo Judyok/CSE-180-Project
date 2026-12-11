@@ -1,0 +1,29 @@
+[0.404s] Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/talklisten': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/evanl/CSE180/CSE-180-Project/MRTP/MRTP/src/talklisten -DCMAKE_INSTALL_PREFIX=/home/evanl/CSE180/CSE-180-Project/install/talklisten
+[0.784s] -- The C compiler identification is GNU 13.3.0
+[2.335s] -- The CXX compiler identification is GNU 13.3.0
+[3.636s] -- Detecting C compiler ABI info
+[4.317s] -- Detecting C compiler ABI info - done
+[4.332s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.332s] -- Detecting C compile features
+[4.332s] -- Detecting C compile features - done
+[4.582s] -- Detecting CXX compiler ABI info
+[5.365s] -- Detecting CXX compiler ABI info - done
+[5.379s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.380s] -- Detecting CXX compile features
+[5.381s] -- Detecting CXX compile features - done
+[5.390s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[5.646s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.827s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[6.362s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[6.387s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[6.416s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.445s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.574s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[6.581s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[6.729s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[7.161s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[7.415s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[7.930s] -- Found example_interfaces: 0.12.1 (/opt/ros/jazzy/share/example_interfaces/cmake)
+[8.148s] -- Configuring done (7.7s)
+[8.180s] -- Generating done (0.0s)
+[8.191s] -- Build files have been written to: /home/evanl/CSE180/CSE-180-Project/build/talklisten

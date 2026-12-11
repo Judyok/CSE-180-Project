@@ -1,0 +1,1 @@
+Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/build/search -- -j20 -l20

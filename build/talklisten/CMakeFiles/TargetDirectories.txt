@@ -1,0 +1,11 @@
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/uninstall.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/talklisten_uninstall.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/talker.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/listener.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/test.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/edit_cache.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/rebuild_cache.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/list_install_components.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/install.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/install/local.dir
+/home/evanl/CSE180/CSE-180-Project/build/talklisten/CMakeFiles/install/strip.dir

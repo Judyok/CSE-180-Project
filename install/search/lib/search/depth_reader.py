@@ -1,25 +1,24 @@
-
+#!/usr/bin/env python3
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import Image
 import numpy as np
-
+from rclpy.qos import QoSProfile, ReliabilityPolicy
 
 class DepthReader(Node):
     def __init__(self):
         super().__init__('depth_reader')
         
-        self.declare_parameter('depth_topic', '/rgbd_camera/depth_image')
-        depth_topic = str(self.get_parameter('depth_topic').value)
+       sensor_qos = QoSProfile(depth=10, reliability=ReliabilityPolicy.BEST_EFFORT)
 
         self.subscription = self.create_subscription(
             Image,
-            depth_topic,
-            self.depth_callback,
-            10
+            '/rgbd_camera/depth_image'
+            self.depth_callback.
+            sensor_qos
         )
 
-    def depth_callback(self, msg):
+    def depth_callback(self, msg: Image):
         if msg.height == 0 or msg.width == 0:
             return
         if msg.encoding == '32FC1':
@@ -49,9 +48,7 @@ class DepthReader(Node):
 
         if len(valid_depths) > 0:
             median_depth = float(np.median(valid_depths))
-            self.get_logger().info(
-                f'Median depth: {median_depth:.2f} meters'
-            )
+            self.get_logger().info(f'Median depth: {median_depth:.2f} meters')
         else:
             self.get_logger().info('No valid depth readings')
 

@@ -1,0 +1,12 @@
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/uninstall.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/navigation_uninstall.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/navigator.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/testnavigation.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/testpackage.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/test.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/edit_cache.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/rebuild_cache.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/list_install_components.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/install.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/install/local.dir
+/home/evanl/CSE180/CSE-180-Project/build/navigation/CMakeFiles/install/strip.dir
