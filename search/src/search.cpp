@@ -10,6 +10,8 @@
 #include <string>
 #include <thread>
 #include <vector>
+#include <atomic>
+#include <limits>
 
 #include "geometry_msgs/msg/point_stamped.hpp"
 #include "geometry_msgs/msg/pose_stamped.hpp"
@@ -39,11 +41,26 @@ namespace
         double z{0.0};
         int count{0};
     };
+
+    geometry_msgs::msg::Quaternion yawToQuaternion(double yaw)
+    {
+        tf2::Quaternion q;
+        q.setRPY(0.0, 0.0, yaw);
+        geometry_msgs::msg::Quaternion msg_q;
+        msg_q.x = q.x();
+        msg_q.y = q.y();
+        msg_q.z = q.z();
+        msg_q.w = q.w();
+        return msg_q;
+    }
 } // namespace
 
 class WarehouseSearchNode : public rclcpp::Node
 {
 public:
+    using NavigateToPose = nav2_msgs::action::NavigateToPose;
+    using GoalHandleNav = rclcpp_action::ClientGoalHandle<NavigateToPose>;
+
     WarehouseSearchNode()
         : Node("warehouse_search_node"),
           tf_buffer_(this->get_clock()),
@@ -53,26 +70,40 @@ public:
         this->declare_parameter<std::string>("depth_topic", "/rgbd_camera/depth_image");
         this->declare_parameter<std::string>("camera_info_topic", "/rgbd_camera/camera_info");
         this->declare_parameter<std::string>("markers_topic", "/detected_people_markers");
+        this->declare_parameter<std::string>("cmd_vel_topic", "/cmd_vel");
+        this->declare_parameter<std::string>("nav_action_name", "navigate_to_pose");
         this->declare_parameter<std::string>("map_frame", "map");
+        this->declare_parameter<std::string>("base_frame", "base_link");
         this->declare_parameter<double>("merge_distance", 0.6);
         this->declare_parameter<double>("spin_angle_rad", 6.283153);
+        this->declare_parameter<double>("spin_speed_rad_s", 0.8);
+        this->declare_parameter<bool>("enable_navigation", true);
+        this->declare_parameter<std::vector<double>>("waypoints_x", {1.0, 4.0, 4.0, 1.0});
+        this->declare_parameter<std::vector<double>>("waypoints_y", {1.0, 1.0, 4.0, 4.0});
+        this->declare_parameter<std::vector<double>>("waypoints_yaw", {0.0, 1.57, 3.14, -1.57});
 
-        detection_topic_ = this->get_parameter("detections_topic").as_string();
+        detections_topic_ = this->get_parameter("detections_topic").as_string();
         depth_topic_ = this->get_parameter("depth_topic").as_string();
         camera_info_topic_ = this->get_parameter("camera_info_topic").as_string();
         markers_topic_ = this->get_parameter("markers_topic").as_string();
+        cmd_vel_topic_ = this->get_parameter("cmd_vel_topic").as_string();
+        nav_action_name_ = this->get_parameter("nav_action_name").as_string();
         map_frame_ = this->get_parameter("map_frame").as_string();
-        merge_distance = this->get_parameter("merge_distance").as_double();
+        base_frame_ = this->get_parameter("base_frame").as_string() merge_distance_ = this->get_parameter("merge_distance").as_double();
         spin_angle_rad_ = this->get_parameter("spin_angle_rad").as_double();
+        spin_speed_rad_s_ = this->get_parameter("spin_speed_rad_s").as_double();
+        enable_navigation_ = this->get_parameter("enable_navigation").as_bool();
 
-        waypoints_ = {
-            {1.0, 1.0, 0.0},
-            {4.0, 1.0, 1.57},
-            {4.0, 4.0, 3.14},
-            {1.0, 4.0, -1.57},
-        };
+        const auto wx = this->get_parameter("waypoints_x").as_double_array();
+        const auto wy = this->get_parameter("waypoints_y").as_double_array();
+        const auto wyaw = this->get_parameter("waypoints_yaw").as_double_array();
+        const size_t n_wp = std::min({wx.size(), wy.size(), wyaw.size()});
+        for (size_t i = 0; i < n_wp; ++i)
+        {
+            waypoints_.push_back(Waypoint2D{wx[i], wy[u], wyaw[i]});
+        }
 
-        auto sensor_qos = rclcpp::SensorDataQos();
+        auto sensor_qos = rclcpp::SensorDataQoS();
         cam_info_sub_ = this->create_subscription<sensor_msgs::msg::CameraInfo>(
             camera_info_topic_, sensor_qos,
             std::bind(&WarehouseSearchNode::cameraInfoCallback, this, std::placeholders::_1));
@@ -83,6 +114,12 @@ public:
             detections_topic_, 10,
             std::bind(&WarehouseSearchNode::detectionsCallback, this, std::placeholders::_1));
         marker_pub_ = this->create_publisher<visualization_msgs::msg::MarkerArray>(markers_topic_, 10);
+        cmd_vel_pub_ = this->create_publisher<geometry_msgs::msg::Twist>(cmd_vel_topic_, 10);
+
+        if (enable_navigation_)
+        {
+            nav_client_ = rclcpp = rclcpp_action::create_client<NavigateToPose>(this, nav_action_name);
+        }
 
         search_thread_ = std::thread(&WarehouseSearchNode::runSearchRoutine, this);
     }
@@ -101,7 +138,7 @@ private:
     {
         std::lock_guard<std::mutex> lock(data_mutex_);
         camera_info_ = *msg;
-        has_camera_info_ = true;
+        has_camera_info_.store(true);
     }
 
     void depthCallback(const sensor_msgs::msg::Image::SharedPtr msg)
@@ -129,6 +166,10 @@ private:
         for (const auto &img : depth_buffer_)
         {
             rclcpp::Time img_time(img.header.stamp);
+            if (img_time.get_clock_type() != target_time.get_clock_type())
+            {
+                continue;
+            }
             double diff = std::abs((img_time - target_time).seconds());
             if (diff <= best_diff)
             {
@@ -223,7 +264,7 @@ private:
         sensor_msgs::msg::Image depth_img;
         {
             std::lock_guard<std::mutex> lock(data_mutex_);
-            if (!has_camera_info_)
+            if (!has_camera_info_.load())
             {
                 return;
             }
@@ -332,7 +373,7 @@ private:
             marker.ns = "people";
             marker.id = id++;
             marker.type = visualization_msgs::msg::Marker::CYLINDER;
-            marker.action = visualization_msgs::msg::Maeker::ADD;
+            marker.action = visualization_msgs::msg::Marker::ADD;
             marker.pose.position.x = person.x;
             marker.pose.position.y = person.y;
             marker.pose.position.z = 0.5;
@@ -371,9 +412,81 @@ private:
         }
     }
 
+    bool navigateToWaypoint(const Waypoint &wp)
+    {
+        if (!enable_navigation_ || !nav_client_)
+        {
+            return true;
+        }
+        if (!nav_client_->wait_for_action_server(std::chrono::seconds(2)))
+        {
+            RCLCPP_WARN_THROTTLE(this->get_logger(), *this->get_clock(), 5000, "Nav2 action server '%s' not available; skipping motion goal.", nav_action_name_.c_str());
+            return false;
+        }
+
+        NavigateToPose::Goal goal_msg;
+        goal_msg.pose.header.frame_id = map_frame_;
+        goal_msg.pose.header.stamp = this->now();
+        goal_msg.pose.pose.position.x = wp.x;
+        goal_msg.pose.pose.position.y = wp.y;
+        goal_msg.pose.pose.position.z = 0.0;
+        goal_msg.pose.pose.orientation = yawToQuaternion(wp.yaw);
+
+        auto goal_future = nav_client_->async_send_goal(goal_msg);
+        if (goal_future.wait_for(std::chrono::seconds(5)) != std::future_status::ready)
+        {
+            RCLCPP_WARN(this->get_logger(), "Timed out waiting for Nav2 goal acceptance.");
+            return false;
+        }
+
+        auto result_future = nav_client_->async_get_result(goal_handle);
+        while (rclcpp::ok() && !search_done_.load())
+        {
+            if (result_future.wait_for(std::chrono::milliseconds(200)) == std::future_status::ready)
+            {
+                auto wrapped = result_future.get();
+                return wrapped.code == rclcpp_action::ResultCode::SUCCEEDED;
+            }
+        }
+        return false;
+    }
+
+    void spinInPlace()
+    {
+        if (std::abs(spin_angle_rad_) < 1e-3 || std::abs(spin_speed_rad_s) < 1e-3)
+        {
+            return;
+        }
+        const double dir = (spin_angle_rad_ >= 0.0) ? 1.0 : -1.0;
+        const double angular_z = dir * std::abs(spin_speed_rad_s_);
+        const double total_duration_s = std::abs(spin_angle_rad_) / std::abs(spin_speed_rad_s_);
+
+        auto start std::chrono::steady_clock::now();
+        rclcpp::Rate rate(20);
+        while (rclcpp::ok() && !search_done_.load())
+        {
+            double elapsed = std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
+            if (elapsed >= total_duration_s)
+            {
+                break;
+            }
+            geometry_msgs::msg::Twist cmd;
+            cmd.angular.z = angular_z;
+            cmd_vel_pub_->publish(cmd);
+            rate.sleep();
+        }
+        stopRobot();
+    }
+
+    void stopRobot()
+    {
+        geometry_msgs::msg::Twist stop_cmd;
+        cmd_vel_pub_->publish(stop_cmd);
+    }
+
     void runSearchRoutine()
     {
-        while (rclcpp::ok() && !has_camera_info_)
+        while (rclcpp::ok() && !has_camera_info_.load())
         {
             std::this_thread::sleep_for(std::chrono::milliseconds(100));
         }
@@ -384,18 +497,19 @@ private:
         {
             const auto &wp = waypoints_[i];
             RCLCPP_INFO(this->get_logger(), "Navigating to waypoint %zu: (%.2f, %.2f, %.2f)", i + 1, wp.x, wp.y, wp.yaw);
-
+            navigateToWaypoint(wp);
             RCLCPP_INFO(this->get_logger(), "Spinning at waypoint %zu...", i + 1);
-
-            std::this_thread::sleep_for(std::chrono::milliseconds(500));
+            spinInPlace();
         }
 
         if (has_start && rclcpp::ok())
         {
             RCLCPP_INFO(this->get_logger(), "Returning to starting pose (%.2f, %.2f, %.2f)...", start_pose.x, start_pose.y, start_pose.yaw);
+            navigateToWaypoint(start_pose);
         }
 
         search_done_.store(true);
+        stopRobot();
         publishMarkers();
         printFinalPeopleList();
     }
@@ -428,9 +542,14 @@ private:
     std::string depth_topic_;
     std::string camera_info_topic_;
     std::string markers_topic_;
+    std::string cmd_vel_topic_;
+    std::string nav_action_name_;
     std::string map_frame_;
+    std::string base_frame_;
     double merge_distance_{0.6};
     double spin_angle_rad_{6.2831853};
+    double spin_speed_rad_s_{0.8};
+    bool enable_navigation_{true};
 
     std::vector<Waypoint2D> waypoints_;
 
@@ -438,13 +557,15 @@ private:
     rclcpp::Subscription<sensor_msgs::msg::Image>::SharedPtr depth_sub_;
     rclcpp::Subscription<vision_msgs::msg::Detection2DArray>::SharedPtr detections_sub_;
     rclcpp::Publisher<visualization_msgs::msg::MarkerArray>::SharedPtr marker_pub_;
+    rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr cmd_vel_pub_;
+    rclcpp_action::Client<NavigateToPose>::SharedPtr nav_client_;
 
     tf2_ros::Buffer tf_buffer_;
     tf2_ros::TransformListener tf_listener_;
 
     std::mutex data_mutex_;
     sensor_msgs::msg::CameraInfo camera_info_;
-    bool has_camera_info_{false};
+    std::atomic<bool> has_camera_info_{false};
     std::deque<sensor_msgs::msg::Image> depth_buffer_;
 
     std::mutex people_mutex_;

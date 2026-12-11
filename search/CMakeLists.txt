@@ -10,6 +10,48 @@ find_package(ament_cmake REQUIRED)
 # uncomment the following section in order to fill in
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)
+find_package(ament_cmake REQUIRED)
+find_package(ament_cmake_python REQUIRED)
+find_package(geometry_msgs REQUIRED)
+find_package(nav2_msgs REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(rclcpp_action REQUIRED)
+find_package(sensor_msgs REQUIRED)
+find_package(tf2 REQUIRED)
+find_package(tf2_geometry_msgs REQUIRED)
+find_package(tf2_ros REQUIRED)
+find_package(vision_msgs REQUIRED)
+find_package(visualization_msgs REQUIRED)
+
+add_executable(warehouse_search_node src/search.cpp)
+ament_target_dependencies(warehouse_search_node
+  geometry_msgs
+  nav2_msgs
+  rclcpp
+  rclcpp_action
+  sensor_msgs
+  tf2
+  tf2_geometry_msgs
+  tf2_ros
+  vision_msgs
+  visualization_msgs
+)
+
+install(PROGRAMS
+  scripts/camera.py
+  scripts/depth_reader.py
+  DESTINATION lib/${PROJECT_NAME}
+)
+
+install(TARGETS
+  warehouse_search_node
+  DESTINATION lib/${PROJECT_NAME}
+)
+
+install(DIRECTORY
+  launch
+  DESTINATION share/${PROJECT_NAME}
+)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)

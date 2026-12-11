@@ -17,6 +17,7 @@ class CameraReceiver(Node):
         self.declare_parameter('max_fps', 4.0)
         self.declare_parameter('model_path', 'yolo11n.pt')
         self.declare_parameter('detection_topic', '/detector')
+        self.declare_parameter('image_topic', '/rgbd_camera/image')
         
         self.conf_threshold = float(self.get_parameter('confidence_threshold').value)
         max_fps = float(self.get_parameter('max_fps').value)
@@ -24,6 +25,7 @@ class CameraReceiver(Node):
         self.last_process_time = 0.0
         
         model_path = str(self.get_parameter('model_path').value)
+        image_topic = str(self.get_parameter('image_topic').value)
         detection_topic = str(self.get_parameter('detection_topic').value)
         self.model = YOLO(model_path)
 
