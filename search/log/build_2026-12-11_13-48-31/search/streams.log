@@ -1,0 +1,102 @@
+[0.014s] Invoking command in '/home/evanl/CSE180/CSE-180-Project/search/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/evanl/CSE180/CSE-180-Project/search -DCMAKE_INSTALL_PREFIX=/home/evanl/CSE180/CSE-180-Project/search/install/search
+[0.430s] -- The C compiler identification is GNU 13.3.0
+[1.549s] -- The CXX compiler identification is GNU 13.3.0
+[2.045s] -- Detecting C compiler ABI info
+[2.366s] -- Detecting C compiler ABI info - done
+[2.371s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.372s] -- Detecting C compile features
+[2.373s] -- Detecting C compile features - done
+[2.639s] -- Detecting CXX compiler ABI info
+[2.890s] -- Detecting CXX compiler ABI info - done
+[2.896s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.896s] -- Detecting CXX compile features
+[2.896s] -- Detecting CXX compile features - done
+[2.911s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[3.011s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.116s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[3.290s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.305s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.331s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.352s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.404s] -- Found nav2_msgs: 1.3.12 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[3.549s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[3.597s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.601s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.679s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[3.914s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[4.001s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.186s] -- Found rclcpp_action: 28.1.21 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[4.199s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[4.226s] -- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)
+[4.233s] -- Found tf2_geometry_msgs: 0.36.21 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[4.328s] -- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[4.330s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[4.330s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.417s] -- Found vision_msgs: 4.1.1 (/opt/ros/jazzy/share/vision_msgs/cmake)
+[4.441s] -- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[4.470s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.548s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.548s] -- Configured cppcheck include dirs: 
+[4.548s] -- Configured cppcheck exclude dirs and/or files: 
+[4.549s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.549s] -- Configured 'flake8' exclude dirs and/or files: 
+[4.551s] -- Added test 'lint_cmake' to check CMake code style
+[4.552s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.554s] -- Added test 'uncrustify' to check C / C++ code style
+[4.554s] -- Configured uncrustify additional arguments: 
+[4.556s] -- Added test 'xmllint' to check XML markup files
+[4.558s] -- Configuring done (4.5s)
+[4.571s] -- Generating done (0.0s)
+[4.574s] -- Build files have been written to: /home/evanl/CSE180/CSE-180-Project/search/build/search
+[4.581s] Invoked command in '/home/evanl/CSE180/CSE-180-Project/search/build/search' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/evanl/CSE180/CSE-180-Project/search -DCMAKE_INSTALL_PREFIX=/home/evanl/CSE180/CSE-180-Project/search/install/search
+[4.582s] Invoking command in '/home/evanl/CSE180/CSE-180-Project/search/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/search/build/search -- -j20 -l20
+[4.613s] [ 50%] [32mBuilding CXX object CMakeFiles/warehouse_search_node.dir/src/search.cpp.o[0m
+[6.663s] [01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:[m[K In member function ‘[01m[Kbool WarehouseSearchNode::[01;32m[KgetCurrentMapPose[m[K({anonymous}::Waypoint2D&)[m[K’:
+[6.663s] [01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:405:49:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Ktf2_ros::Buffer::lookupTransform(std::string&, const char [10], const tf2::TimePoint&, rclcpp::Duration)[m[K’
+[6.663s]   405 |             auto tf = [01;31m[Ktf_buffer_.lookupTransform([m[K
+[6.664s]       |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[6.664s]   406 | [01;31m[K                map_frame_, "base_link", tf2::TimePointZero,[m[K
+[6.664s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.664s]   407 | [01;31m[K                rclcpp::Duration::from_seconds(0.5))[m[K;
+[6.664s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.664s] In file included from [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/async_buffer_interface.hpp:39[m[K,
+[6.664s]                  from [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:44[m[K,
+[6.664s]                  from [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.h:35[m[K,
+[6.664s]                  from [01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:28[m[K:
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2/tf2/buffer_core.hpp:158:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvirtual geometry_msgs::msg::TransformStamped tf2::BufferCore::[01;32m[KlookupTransform[m[K(const std::string&, const tf2::TimePoint&, const std::string&, const tf2::TimePoint&, const std::string&) const[m[K’
+[6.664s]   158 |   [01;36m[KlookupTransform[m[K(
+[6.664s]       |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2/tf2/buffer_core.hpp:158:3:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 4 provided
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2/tf2/buffer_core.hpp:140:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvirtual geometry_msgs::msg::TransformStamped tf2::BufferCore::[01;32m[KlookupTransform[m[K(const std::string&, const std::string&, const tf2::TimePoint&) const[m[K’
+[6.664s]   140 |   [01;36m[KlookupTransform[m[K(
+[6.664s]       |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2/tf2/buffer_core.hpp:140:3:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 4 provided
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:129:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvirtual geometry_msgs::msg::TransformStamped tf2_ros::Buffer::[01;32m[KlookupTransform[m[K(const std::string&, const std::string&, const tf2::TimePoint&, tf2::Duration) const[m[K’
+[6.664s]   129 |   [01;36m[KlookupTransform[m[K(
+[6.664s]       |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:131:54:[m[K [01;36m[Knote: [m[K  no known conversion for argument 4 from ‘[01m[Krclcpp::Duration[m[K’ to ‘[01m[Ktf2::Duration[m[K’ {aka ‘[01m[Kstd::chrono::duration<long int, std::ratio<1, 1000000000> >[m[K’}
+[6.664s]   131 |     const tf2::TimePoint & time, [01;36m[Kconst tf2::Duration timeout[m[K) const override;
+[6.664s]       |                                  [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:139:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kgeometry_msgs::msg::TransformStamped tf2_ros::Buffer::[01;32m[KlookupTransform[m[K(const std::string&, const std::string&, const rclcpp::Time&, rclcpp::Duration) const[m[K’
+[6.664s]   139 |   [01;36m[KlookupTransform[m[K(
+[6.664s]       |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:141:26:[m[K [01;36m[Knote: [m[K  no known conversion for argument 3 from ‘[01m[Kconst tf2::TimePoint[m[K’ {aka ‘[01m[Kconst std::chrono::time_point<std::chrono::_V2::system_clock, std::chrono::duration<long int, std::ratio<1, 1000000000> > >[m[K’} to ‘[01m[Kconst rclcpp::Time&[m[K’
+[6.664s]   141 |     [01;36m[Kconst rclcpp::Time & time[m[K,
+[6.664s]       |     [01;36m[K~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:161:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvirtual geometry_msgs::msg::TransformStamped tf2_ros::Buffer::[01;32m[KlookupTransform[m[K(const std::string&, const tf2::TimePoint&, const std::string&, const tf2::TimePoint&, const std::string&, tf2::Duration) const[m[K’
+[6.664s]   161 |   [01;36m[KlookupTransform[m[K(
+[6.664s]       |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:161:3:[m[K [01;36m[Knote: [m[K  candidate expects 6 arguments, 4 provided
+[6.664s] [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:173:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kgeometry_msgs::msg::TransformStamped tf2_ros::Buffer::[01;32m[KlookupTransform[m[K(const std::string&, const rclcpp::Time&, const std::string&, const rclcpp::Time&, const std::string&, rclcpp::Duration) const[m[K’
+[6.664s]   173 |   [01;36m[KlookupTransform[m[K(
+[6.664s]       |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[6.665s] [01m[K/opt/ros/jazzy/include/tf2_ros/tf2_ros/buffer.hpp:173:3:[m[K [01;36m[Knote: [m[K  candidate expects 6 arguments, 4 provided
+[6.671s] [01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:[m[K In member function ‘[01m[Kbool WarehouseSearchNode::[01;32m[KnavigateToWaypoint[m[K(const {anonymous}::Waypoint2D&)[m[K’:
+[6.671s] [01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:448:60:[m[K [01;31m[Kerror: [m[K‘[01m[Kgoal_handle[m[K’ was not declared in this scope; did you mean ‘[01m[KGoalHandleNav[m[K’?
+[6.672s]   448 |         auto result_future = nav_client_->async_get_result([01;31m[Kgoal_handle[m[K);
+[6.672s]       |                                                            [01;31m[K^~~~~~~~~~~[m[K
+[6.672s]       |                                                            [32m[KGoalHandleNav[m[K
+[10.143s] gmake[2]: *** [CMakeFiles/warehouse_search_node.dir/build.make:76: CMakeFiles/warehouse_search_node.dir/src/search.cpp.o] Error 1
+[10.144s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/warehouse_search_node.dir/all] Error 2
+[10.144s] gmake: *** [Makefile:146: all] Error 2
+[10.146s] Invoked command in '/home/evanl/CSE180/CSE-180-Project/search/build/search' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/search/build/search -- -j20 -l20

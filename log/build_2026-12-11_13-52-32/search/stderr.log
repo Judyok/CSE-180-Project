@@ -1,0 +1,7 @@
+[01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:[m[K In member function ‘[01m[Kbool WarehouseSearchNode::[01;32m[KnavigateToWaypoint[m[K(const {anonymous}::Waypoint2D&)[m[K’:
+[01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:448:46:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kif[m[K’
+  448 |         auto goal_handle = goal_future.get() [01;31m[Kif[m[K (!goal_handle)
+      |                                              [01;31m[K^~[m[K
+gmake[2]: *** [CMakeFiles/warehouse_search_node.dir/build.make:76: CMakeFiles/warehouse_search_node.dir/src/search.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/warehouse_search_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

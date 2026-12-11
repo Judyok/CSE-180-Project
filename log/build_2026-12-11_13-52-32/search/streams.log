@@ -1,0 +1,61 @@
+[0.009s] Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/evanl/CSE180/CSE-180-Project/search -DCMAKE_INSTALL_PREFIX=/home/evanl/CSE180/CSE-180-Project/install/search
+[0.273s] -- The C compiler identification is GNU 13.3.0
+[1.015s] -- The CXX compiler identification is GNU 13.3.0
+[1.604s] -- Detecting C compiler ABI info
+[1.910s] -- Detecting C compiler ABI info - done
+[1.916s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.916s] -- Detecting C compile features
+[1.916s] -- Detecting C compile features - done
+[2.173s] -- Detecting CXX compiler ABI info
+[2.578s] -- Detecting CXX compiler ABI info - done
+[2.583s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.583s] -- Detecting CXX compile features
+[2.583s] -- Detecting CXX compile features - done
+[2.586s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.679s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.753s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[3.101s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.111s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.123s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.137s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.171s] -- Found nav2_msgs: 1.3.12 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[3.280s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[3.316s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.318s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.370s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[3.537s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[3.618s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.771s] -- Found rclcpp_action: 28.1.21 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[3.780s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[3.796s] -- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)
+[3.800s] -- Found tf2_geometry_msgs: 0.36.21 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[3.855s] -- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[3.856s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.856s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.914s] -- Found vision_msgs: 4.1.1 (/opt/ros/jazzy/share/vision_msgs/cmake)
+[3.927s] -- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[3.949s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.023s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.023s] -- Configured cppcheck include dirs: 
+[4.023s] -- Configured cppcheck exclude dirs and/or files: 
+[4.025s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.025s] -- Configured 'flake8' exclude dirs and/or files: 
+[4.026s] -- Added test 'lint_cmake' to check CMake code style
+[4.027s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.030s] -- Added test 'uncrustify' to check C / C++ code style
+[4.030s] -- Configured uncrustify additional arguments: 
+[4.031s] -- Added test 'xmllint' to check XML markup files
+[4.032s] -- Configuring done (4.0s)
+[4.045s] -- Generating done (0.0s)
+[4.050s] -- Build files have been written to: /home/evanl/CSE180/CSE-180-Project/build/search
+[4.058s] Invoked command in '/home/evanl/CSE180/CSE-180-Project/build/search' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/evanl/CSE180/CSE-180-Project/search -DCMAKE_INSTALL_PREFIX=/home/evanl/CSE180/CSE-180-Project/install/search
+[4.059s] Invoking command in '/home/evanl/CSE180/CSE-180-Project/build/search': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/build/search -- -j20 -l20
+[4.090s] [ 50%] [32mBuilding CXX object CMakeFiles/warehouse_search_node.dir/src/search.cpp.o[0m
+[6.006s] [01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:[m[K In member function ‘[01m[Kbool WarehouseSearchNode::[01;32m[KnavigateToWaypoint[m[K(const {anonymous}::Waypoint2D&)[m[K’:
+[6.006s] [01m[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:448:46:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kif[m[K’
+[6.006s]   448 |         auto goal_handle = goal_future.get() [01;31m[Kif[m[K (!goal_handle)
+[6.006s]       |                                              [01;31m[K^~[m[K
+[9.412s] gmake[2]: *** [CMakeFiles/warehouse_search_node.dir/build.make:76: CMakeFiles/warehouse_search_node.dir/src/search.cpp.o] Error 1
+[9.412s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/warehouse_search_node.dir/all] Error 2
+[9.412s] gmake: *** [Makefile:146: all] Error 2
+[9.414s] Invoked command in '/home/evanl/CSE180/CSE-180-Project/build/search' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/evanl/CSE180/CSE-180-Project/build/search -- -j20 -l20

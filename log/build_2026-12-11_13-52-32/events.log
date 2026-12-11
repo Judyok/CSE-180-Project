@@ -1,0 +1,168 @@
+[0.000000] (-) TimerEvent: {}
+[0.000155] (-) JobUnselected: {'identifier': 'examples'}
+[0.000283] (-) JobUnselected: {'identifier': 'first'}
+[0.000307] (-) JobUnselected: {'identifier': 'gazeboenvs'}
+[0.000508] (-) JobUnselected: {'identifier': 'multipletopics'}
+[0.000529] (-) JobUnselected: {'identifier': 'navigation'}
+[0.000629] (-) JobUnselected: {'identifier': 'talklisten'}
+[0.000651] (search) JobQueued: {'identifier': 'search', 'dependencies': OrderedDict()}
+[0.000944] (search) JobStarted: {'identifier': 'search'}
+[0.007560] (search) JobProgress: {'identifier': 'search', 'progress': 'cmake'}
+[0.008456] (search) Command: {'cmd': ['/usr/bin/cmake', '/home/evanl/CSE180/CSE-180-Project/search', '-DCMAKE_INSTALL_PREFIX=/home/evanl/CSE180/CSE-180-Project/install/search'], 'cwd': '/home/evanl/CSE180/CSE-180-Project/build/search', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'evanl', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIT_ASKPASS': '/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/evanl', 'OLDPWD': '/home/evanl/CSE180/CSE-180-Project/search', 'TERM_PROGRAM_VERSION': '1.150.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-5696d92d-1bf8-4d3b-aa3f-4bc384d32ff1.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/evanl/CSE180/CSE-180-Project/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'evanl', 'NAME': 'LAPTOP-JTK61G0O', 'WSL_INTEROP': '/run/WSL/468_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Razer/ChromaBroadcast/bin:/mnt/c/Program Files/Razer/ChromaBroadcast/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/PharosSystems/Core:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/WINDOWS/system32/config/systemprofile/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files (x86)/Razer Chroma SDK/bin:/mnt/c/Program Files/Razer Chroma SDK/bin:/mnt/c/Users/evanl/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/evanl/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/evanl/AppData/Local/PowerToys/:/mnt/c/mingw64/bin:/mnt/c/Program Files/nodejs/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/evanl/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/evanl/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/evanl/AppData/Roaming/TinyTeX/bin/windows:/mnt/c/Users/evanl/AppData/Roaming/npm:/mnt/c/Users/evanl/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/mnt/c/Users/evanl/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/evanl/AppData/Local/PowerToys/DSCModules/:/mnt/c/Users/evanl/AppData/Local/PowerToys/bin/:/snap/bin:/home/evanl/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-db7820592a.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/evanl/CSE180/CSE-180-Project/build/search', 'COPILOT_DEBUG_NONCE': '078c57126cbccf2a66acffeddd8ffdea', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}), 'shell': False}
+[0.099857] (-) TimerEvent: {}
+[0.200132] (-) TimerEvent: {}
+[0.273545] (search) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.300386] (-) TimerEvent: {}
+[0.400657] (-) TimerEvent: {}
+[0.501009] (-) TimerEvent: {}
+[0.601314] (-) TimerEvent: {}
+[0.701587] (-) TimerEvent: {}
+[0.801852] (-) TimerEvent: {}
+[0.902107] (-) TimerEvent: {}
+[1.002440] (-) TimerEvent: {}
+[1.015570] (search) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.102549] (-) TimerEvent: {}
+[1.202804] (-) TimerEvent: {}
+[1.303060] (-) TimerEvent: {}
+[1.403316] (-) TimerEvent: {}
+[1.503548] (-) TimerEvent: {}
+[1.603836] (-) TimerEvent: {}
+[1.605187] (search) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.703966] (-) TimerEvent: {}
+[1.804252] (-) TimerEvent: {}
+[1.904506] (-) TimerEvent: {}
+[1.911119] (search) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.916558] (search) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.916833] (search) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.917013] (search) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.004613] (-) TimerEvent: {}
+[2.104900] (-) TimerEvent: {}
+[2.173672] (search) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.205003] (-) TimerEvent: {}
+[2.305370] (-) TimerEvent: {}
+[2.405647] (-) TimerEvent: {}
+[2.505911] (-) TimerEvent: {}
+[2.578675] (search) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.583623] (search) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.583832] (search) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.584063] (search) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.586657] (search) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[2.606043] (-) TimerEvent: {}
+[2.680402] (search) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[2.706251] (-) TimerEvent: {}
+[2.754154] (search) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[2.806369] (-) TimerEvent: {}
+[2.906769] (-) TimerEvent: {}
+[3.007152] (-) TimerEvent: {}
+[3.101931] (search) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[3.107303] (-) TimerEvent: {}
+[3.111878] (search) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[3.123746] (search) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.137512] (search) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.171779] (search) StdoutLine: {'line': b'-- Found nav2_msgs: 1.3.12 (/opt/ros/jazzy/share/nav2_msgs/cmake)\n'}
+[3.207467] (-) TimerEvent: {}
+[3.280973] (search) StdoutLine: {'line': b'-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[3.307662] (-) TimerEvent: {}
+[3.316778] (search) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[3.319417] (search) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.370677] (search) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[3.407797] (-) TimerEvent: {}
+[3.508185] (-) TimerEvent: {}
+[3.538188] (search) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[3.608306] (-) TimerEvent: {}
+[3.619276] (search) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.708389] (-) TimerEvent: {}
+[3.771592] (search) StdoutLine: {'line': b'-- Found rclcpp_action: 28.1.21 (/opt/ros/jazzy/share/rclcpp_action/cmake)\n'}
+[3.780832] (search) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[3.797185] (search) StdoutLine: {'line': b'-- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[3.801248] (search) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.21 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[3.808590] (-) TimerEvent: {}
+[3.856025] (search) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[3.856985] (search) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[3.857130] (search) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.908744] (-) TimerEvent: {}
+[3.914656] (search) StdoutLine: {'line': b'-- Found vision_msgs: 4.1.1 (/opt/ros/jazzy/share/vision_msgs/cmake)\n'}
+[3.928161] (search) StdoutLine: {'line': b'-- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)\n'}
+[3.949799] (search) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[4.008894] (-) TimerEvent: {}
+[4.024027] (search) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[4.024209] (search) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[4.024283] (search) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[4.025449] (search) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[4.025583] (search) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[4.026775] (search) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.027722] (search) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[4.030866] (search) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[4.030972] (search) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[4.031946] (search) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.033240] (search) StdoutLine: {'line': b'-- Configuring done (4.0s)\n'}
+[4.046357] (search) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[4.050527] (search) StdoutLine: {'line': b'-- Build files have been written to: /home/evanl/CSE180/CSE-180-Project/build/search\n'}
+[4.058395] (search) CommandEnded: {'returncode': 0}
+[4.059217] (search) JobProgress: {'identifier': 'search', 'progress': 'build'}
+[4.059536] (search) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/evanl/CSE180/CSE-180-Project/build/search', '--', '-j20', '-l20'], 'cwd': '/home/evanl/CSE180/CSE-180-Project/build/search', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'evanl', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIT_ASKPASS': '/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/evanl', 'OLDPWD': '/home/evanl/CSE180/CSE-180-Project/search', 'TERM_PROGRAM_VERSION': '1.150.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-5696d92d-1bf8-4d3b-aa3f-4bc384d32ff1.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/evanl/CSE180/CSE-180-Project/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'evanl', 'NAME': 'LAPTOP-JTK61G0O', 'WSL_INTEROP': '/run/WSL/468_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Razer/ChromaBroadcast/bin:/mnt/c/Program Files/Razer/ChromaBroadcast/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/PharosSystems/Core:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/WINDOWS/system32/config/systemprofile/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files (x86)/Razer Chroma SDK/bin:/mnt/c/Program Files/Razer Chroma SDK/bin:/mnt/c/Users/evanl/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/evanl/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/evanl/AppData/Local/PowerToys/:/mnt/c/mingw64/bin:/mnt/c/Program Files/nodejs/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/evanl/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/evanl/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/evanl/AppData/Roaming/TinyTeX/bin/windows:/mnt/c/Users/evanl/AppData/Roaming/npm:/mnt/c/Users/evanl/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/mnt/c/Users/evanl/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/evanl/AppData/Local/PowerToys/DSCModules/:/mnt/c/Users/evanl/AppData/Local/PowerToys/bin/:/snap/bin:/home/evanl/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/evanl/.vscode-server/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-db7820592a.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/evanl/CSE180/CSE-180-Project/build/search', 'COPILOT_DEBUG_NONCE': '078c57126cbccf2a66acffeddd8ffdea', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}), 'shell': False}
+[4.090986] (search) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/warehouse_search_node.dir/src/search.cpp.o\x1b[0m\n'}
+[4.109059] (-) TimerEvent: {}
+[4.209413] (-) TimerEvent: {}
+[4.309841] (-) TimerEvent: {}
+[4.410128] (-) TimerEvent: {}
+[4.510529] (-) TimerEvent: {}
+[4.610822] (-) TimerEvent: {}
+[4.711117] (-) TimerEvent: {}
+[4.811491] (-) TimerEvent: {}
+[4.911838] (-) TimerEvent: {}
+[5.012120] (-) TimerEvent: {}
+[5.112551] (-) TimerEvent: {}
+[5.212870] (-) TimerEvent: {}
+[5.313369] (-) TimerEvent: {}
+[5.413825] (-) TimerEvent: {}
+[5.514170] (-) TimerEvent: {}
+[5.614663] (-) TimerEvent: {}
+[5.715047] (-) TimerEvent: {}
+[5.815339] (-) TimerEvent: {}
+[5.915636] (-) TimerEvent: {}
+[6.006338] (search) StderrLine: {'line': b'\x1b[01m\x1b[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool WarehouseSearchNode::\x1b[01;32m\x1b[KnavigateToWaypoint\x1b[m\x1b[K(const {anonymous}::Waypoint2D&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.006601] (search) StderrLine: {'line': b'\x1b[01m\x1b[K/home/evanl/CSE180/CSE-180-Project/search/src/search.cpp:448:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K,\x1b[m\x1b[K\xe2\x80\x99 or \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[Kif\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.006764] (search) StderrLine: {'line': b'  448 |         auto goal_handle = goal_future.get() \x1b[01;31m\x1b[Kif\x1b[m\x1b[K (!goal_handle)\n'}
+[6.006918] (search) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[6.015803] (-) TimerEvent: {}
+[6.116172] (-) TimerEvent: {}
+[6.216607] (-) TimerEvent: {}
+[6.316938] (-) TimerEvent: {}
+[6.417296] (-) TimerEvent: {}
+[6.517673] (-) TimerEvent: {}
+[6.617966] (-) TimerEvent: {}
+[6.718305] (-) TimerEvent: {}
+[6.818599] (-) TimerEvent: {}
+[6.918921] (-) TimerEvent: {}
+[7.019251] (-) TimerEvent: {}
+[7.119768] (-) TimerEvent: {}
+[7.220227] (-) TimerEvent: {}
+[7.320722] (-) TimerEvent: {}
+[7.421147] (-) TimerEvent: {}
+[7.521668] (-) TimerEvent: {}
+[7.622118] (-) TimerEvent: {}
+[7.722788] (-) TimerEvent: {}
+[7.823161] (-) TimerEvent: {}
+[7.923439] (-) TimerEvent: {}
+[8.023857] (-) TimerEvent: {}
+[8.124175] (-) TimerEvent: {}
+[8.224626] (-) TimerEvent: {}
+[8.324910] (-) TimerEvent: {}
+[8.425189] (-) TimerEvent: {}
+[8.525561] (-) TimerEvent: {}
+[8.625892] (-) TimerEvent: {}
+[8.726397] (-) TimerEvent: {}
+[8.826717] (-) TimerEvent: {}
+[8.927153] (-) TimerEvent: {}
+[9.027612] (-) TimerEvent: {}
+[9.128098] (-) TimerEvent: {}
+[9.228544] (-) TimerEvent: {}
+[9.329063] (-) TimerEvent: {}
+[9.412636] (search) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/warehouse_search_node.dir/build.make:76: CMakeFiles/warehouse_search_node.dir/src/search.cpp.o] Error 1\n'}
+[9.412890] (search) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/warehouse_search_node.dir/all] Error 2\n'}
+[9.412974] (search) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.415150] (search) CommandEnded: {'returncode': 2}
+[9.421965] (search) JobEnded: {'identifier': 'search', 'rc': 2}
+[9.429345] (-) TimerEvent: {}
+[9.432601] (-) EventReactorShutdown: {}

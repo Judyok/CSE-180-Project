@@ -12,9 +12,14 @@
 #include <vector>
 #include <atomic>
 #include <limits>
+#include <future>
 
 #include "geometry_msgs/msg/point_stamped.hpp"
 #include "geometry_msgs/msg/pose_stamped.hpp"
+#include "geometry_msgs/msg/twist.hpp"
+#include "nav2_msgs/action/navigate_to_pose.hpp"
+#include "rclcpp_action/rclcpp_action.hpp"
+#include "tf2/LinearMath/Quaternion.h"
 #include "rclcpp/rclcpp.hpp"
 #include "sensor_msgs/msg/camera_info.hpp"
 #include "sensor_msgs/msg/image.hpp"
@@ -89,7 +94,8 @@ public:
         cmd_vel_topic_ = this->get_parameter("cmd_vel_topic").as_string();
         nav_action_name_ = this->get_parameter("nav_action_name").as_string();
         map_frame_ = this->get_parameter("map_frame").as_string();
-        base_frame_ = this->get_parameter("base_frame").as_string() merge_distance_ = this->get_parameter("merge_distance").as_double();
+        base_frame_ = this->get_parameter("base_frame").as_string();
+        merge_distance_ = this->get_parameter("merge_distance").as_double();
         spin_angle_rad_ = this->get_parameter("spin_angle_rad").as_double();
         spin_speed_rad_s_ = this->get_parameter("spin_speed_rad_s").as_double();
         enable_navigation_ = this->get_parameter("enable_navigation").as_bool();
@@ -100,7 +106,7 @@ public:
         const size_t n_wp = std::min({wx.size(), wy.size(), wyaw.size()});
         for (size_t i = 0; i < n_wp; ++i)
         {
-            waypoints_.push_back(Waypoint2D{wx[i], wy[u], wyaw[i]});
+            waypoints_.push_back(Waypoint2D{wx[i], wy[i], wyaw[i]});
         }
 
         auto sensor_qos = rclcpp::SensorDataQoS();
@@ -118,7 +124,7 @@ public:
 
         if (enable_navigation_)
         {
-            nav_client_ = rclcpp = rclcpp_action::create_client<NavigateToPose>(this, nav_action_name);
+            nav_client_ = rclcpp_action::create_client<NavigateToPose>(this, nav_action_name_);
         }
 
         search_thread_ = std::thread(&WarehouseSearchNode::runSearchRoutine, this);
@@ -397,8 +403,8 @@ private:
         try
         {
             auto tf = tf_buffer_.lookupTransform(
-                map_frame_, "base_link", tf2::TimePointZero,
-                rclcpp::Duration::from_seconds(0.5));
+                map_frame_, base_frame_, tf2::TimePointZero,
+                std::chrono::milliseconds(500));
             out_pose.x = tf.transform.translation.x;
             out_pose.y = tf.transform.translation.y;
             const auto &q = tf.transform.rotation;
@@ -407,12 +413,12 @@ private:
         }
         catch (const tf2::TransformException &ex)
         {
-            RCLCPP_WARN(this->get_logger(), "Could not read starting pose: %s", ex.what());
+            RCLCPP_WARN(this->get_logger(), "Could not read starting pose: (%s --> %s): %s", map_frame_.c_str(), base_frame_.c_str(), ex.what());
             return false;
         }
     }
 
-    bool navigateToWaypoint(const Waypoint &wp)
+    bool navigateToWaypoint(const Waypoint2D &wp)
     {
         if (!enable_navigation_ || !nav_client_)
         {
@@ -439,6 +445,13 @@ private:
             return false;
         }
 
+        auto goal_handle = goal_future.get();
+        if (!goal_handle)
+        {
+            RCLCPP_WARN(this->get_logger(), "Nav2 goal rejected.");
+            return false;
+        }
+
         auto result_future = nav_client_->async_get_result(goal_handle);
         while (rclcpp::ok() && !search_done_.load())
         {
@@ -453,7 +466,7 @@ private:
 
     void spinInPlace()
     {
-        if (std::abs(spin_angle_rad_) < 1e-3 || std::abs(spin_speed_rad_s) < 1e-3)
+        if (std::abs(spin_angle_rad_) < 1e-3 || std::abs(spin_speed_rad_s_) < 1e-3)
         {
             return;
         }
@@ -461,7 +474,7 @@ private:
         const double angular_z = dir * std::abs(spin_speed_rad_s_);
         const double total_duration_s = std::abs(spin_angle_rad_) / std::abs(spin_speed_rad_s_);
 
-        auto start std::chrono::steady_clock::now();
+        auto start = std::chrono::steady_clock::now();
         rclcpp::Rate rate(20);
         while (rclcpp::ok() && !search_done_.load())
         {

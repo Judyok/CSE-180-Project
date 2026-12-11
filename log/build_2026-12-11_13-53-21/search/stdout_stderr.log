@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/warehouse_search_node.dir/src/search.cpp.o[0m
+[100%] [32m[1mLinking CXX executable warehouse_search_node[0m
+[100%] Built target warehouse_search_node
+-- Install configuration: ""
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/lib/search/camera.py
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/lib/search/depth_reader.py
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/ament_index/resource_index/package_run_dependencies/search
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/ament_index/resource_index/parent_prefix_path/search
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/environment/ament_prefix_path.sh
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/environment/ament_prefix_path.dsv
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/environment/path.sh
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/environment/path.dsv
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/local_setup.bash
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/local_setup.sh
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/local_setup.zsh
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/local_setup.dsv
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.dsv
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/ament_index/resource_index/packages/search
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/cmake/searchConfig.cmake
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/cmake/searchConfig-version.cmake
+-- Installing: /home/evanl/CSE180/CSE-180-Project/install/search/share/search/package.xml
