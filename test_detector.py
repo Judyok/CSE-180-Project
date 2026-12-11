@@ -4,7 +4,7 @@ from ultralytics import YOLO
 model = YOLO("yolo11n.pt")
 
 # Load our test image and run detection
-results = model("detection/images/test.jpg")
+results = model("detector/images/test.jpg")
 
 # Check the detected objects
 for result in results:
@@ -23,4 +23,4 @@ for result in results:
             print("Confidence:", round(confidence * 100, 2), "%")
 
     # Save the image with bounding boxes
-    result.save(filename="detection/images/result.jpg")
+    result.save(filename="detector/images/result.jpg")
